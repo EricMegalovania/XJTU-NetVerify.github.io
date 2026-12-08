@@ -67,6 +67,10 @@ Run server
 rm -rf public; hugo server
 # local test
 # hugo server -D --bind 0.0.0.0 --baseURL http://<your.ip.or.url>:1313
+
+# for Windows
+fnm use 24.22.1  # >= 22.15.0
+HUGO_SECURITY_NODE_PERMISSIONS_DISABLE=true npm run dev
 ```
 
 runs on [localhost:1313](http://localhost:1313)
